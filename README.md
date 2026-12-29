@@ -1,3 +1,4 @@
-# git-practice 
+# Title from my computer 
 
 I am learning Git.
+
