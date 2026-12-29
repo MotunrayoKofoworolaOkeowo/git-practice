@@ -1,1 +1,3 @@
-# git-practice
+# git-practice 
+
+I am learning Git.
