@@ -1,3 +1,3 @@
-# git-practice 
+# Title from GitHub
 
 I am learning Git.
